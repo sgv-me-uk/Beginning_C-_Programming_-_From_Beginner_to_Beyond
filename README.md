@@ -1,5 +1,5 @@
 # Beginning_C-_Programming_-_From_Beginner_to_Beyond
-My solutions to course assignments
+My solutions to course assignments.
 
 The course is an introductory guided learning path for learning C++ on the Udemy platform:
 https://www.udemy.com/course/beginning-c-plus-plus-programming
